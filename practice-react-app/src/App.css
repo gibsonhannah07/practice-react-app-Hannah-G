@@ -1,0 +1,65 @@
+/* border and padding to each profile card
+flexbox or grid for alignment */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgba(250, 250, 247, 0.767);
+  color: black;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+
+
+.container-heading {
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 28px;
+  margin-bottom: 24px;
+  border: 3px solid black;
+  background-color: skyblue;
+  border-radius: 8px;
+  padding: 12px 24px;
+}
+
+.cards-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  background-color: white;
+  border: 5px solid rgb(60, 60, 156);
+  border-radius: 20px;
+  padding: 20px;
+  width: 220px;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: skyblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+}
+
+.profile-name {
+  font-size: 20px;
+}
+
+
+.profile-bio {
+  font-size: 12px;
+  font-style: italic;
+}
+
+.profile-card:hover {
+  background-color: rgb(104, 159, 181);
+  cursor: pointer;
+}
